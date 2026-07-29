@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,city,state,country,signup_date
+1,Aryan,Maharaj,udantdewan@example.net,Bongaigaon,Assam,India,2025-12-24
+2,Azad,Balan,kamdarviraj@example.net,Kishanganj,Gujarat,India,2025-12-20
+3,Oni,Kannan,zmall@example.org,Bhusawal,Karnataka,India,2026-01-01
+4,Tanveer,Nayar,chandalajita@example.org,Hapur,Punjab,India,2025-11-18
+5,Caleb,Sharaf,radhakrishnanfarhan@example.net,Tadipatri,West Bengal,India,2025-11-17
+6,Rehaan,Boase,karibimala@example.org,Salem,Madhya Pradesh,India,2025-11-27
+7,Janya,Gaba,isha34@example.net,Narasaraopet,Rajasthan,India,2025-11-18
+8,Yash,Gade,rraghavan@example.net,Anantapur,Uttarakhand,India,2025-11-08
+9,Daksh,Karnik,muttinandini@example.com,Rajpur Sonarpur,Odisha,India,2026-01-06
+10,Divya,Kala,prandhawa@example.com,Bilaspur,Chhattisgarh,India,2026-01-17
+11,Adya,Sangha,opathak@example.org,Mysore,Tripura,India,2025-11-15
+12,Imaran,Dua,pahalbhatt@example.com,Kavali,Manipur,India,2025-10-26
+13,Advay,Contractor,harini14@example.com,Malda,Andhra Pradesh,India,2025-12-13
+14,Adya,Tella,yashicacherian@example.net,Guna,Punjab,India,2026-01-25
+15,Kashvi,Edwin,naikvrinda@example.org,Mirzapur,Uttarakhand,India,2025-11-10
+16,Wriddhish,Bhardwaj,farhanchada@example.net,Coimbatore,Tripura,India,2026-01-10
+17,Jeremiah,Dave,qgandhi@example.net,Rajpur Sonarpur,Nagaland,India,2025-12-14
+18,Sai,Muni,cprakash@example.net,Jamshedpur,Haryana,India,2026-01-05
+19,Hamsini,Bail,thomasamble@example.org,Berhampur,Assam,India,2025-11-13
+20,Ganga,Bobal,aryasunder@example.org,Aurangabad,Odisha,India,2026-01-20
+21,Urvashi,Ray,girindrachatterjee@example.net,Raichur,Maharashtra,India,2025-12-08
+22,Chatura,Chaudhari,rauharinakshi@example.org,Nellore,Gujarat,India,2025-12-02
+23,Logan,Sami,aryashere@example.org,Mango,Uttar Pradesh,India,2025-12-14
+24,Guneet,Bedi,chanderwarjas@example.org,Shivpuri,Meghalaya,India,2026-01-16
+25,Nandini,Bhargava,ladliagate@example.com,Malda,Jharkhand,India,2025-11-12
+26,Vidhi,Dubey,chamankalla@example.org,Satara,Arunachal Pradesh,India,2025-12-03
+27,Vansha,Thakkar,daksheshtrivedi@example.org,Coimbatore,Punjab,India,2025-10-27
+28,Wahab,Raval,koshybalveer@example.net,Gurgaon,Sikkim,India,2025-10-28
+29,Diya,Lal,diptakhare@example.com,Mira-Bhayandar,Sikkim,India,2025-12-19
+30,Tanvi,Mutti,andratara@example.net,Srinagar,Nagaland,India,2025-12-25
+31,Alka,Deo,ekapad35@example.com,Bahraich,Uttarakhand,India,2025-11-12
+32,Chasmum,Wadhwa,mistryhemang@example.org,Bhiwandi,Bihar,India,2025-12-15
+33,Nachiket,Magar,shivansh53@example.net,Dibrugarh,Meghalaya,India,2026-01-04
+34,Charan,Chanda,cmalhotra@example.org,Bikaner,Rajasthan,India,2025-11-16
+35,Neel,Sathe,handra@example.org,Bongaigaon,Arunachal Pradesh,India,2026-01-27
+36,Manbir,Sani,benjaminmorar@example.com,Secunderabad,Gujarat,India,2026-01-13
+37,Harshil,Pandya,pdubey@example.org,Haridwar,Andhra Pradesh,India,2025-12-29
+38,Gaurangi,Sabharwal,amaradutta@example.net,Eluru,West Bengal,India,2025-11-08
+39,Upma,Kapadia,trivenipalla@example.com,Rajahmundry,Andhra Pradesh,India,2025-10-25
+40,Mohini,Narasimhan,ekaraj45@example.net,Jorhat,Karnataka,India,2025-12-27
+41,Jack,Lal,alkabarad@example.org,Hapur,Telangana,India,2026-01-23
+42,Rajata,Vaidya,rajanranveer@example.com,Junagadh,Andhra Pradesh,India,2026-01-08
+43,Ronith,Patla,qboase@example.com,Amravati,Telangana,India,2025-12-12
+44,Yashica,More,znarain@example.net,Begusarai,Chhattisgarh,India,2026-01-20
+45,Ladli,Ghosh,nidra80@example.com,Bhagalpur,Maharashtra,India,2025-11-10
+46,Ekanta,Shroff,rsathe@example.org,Gulbarga,Sikkim,India,2026-01-08
+47,Yutika,Nayak,keerdayita@example.org,Siliguri,Andhra Pradesh,India,2025-10-30
+48,Vaishnavi,Bora,osachdeva@example.net,Yamunanagar,Meghalaya,India,2025-10-26
+49,Manbir,Ahluwalia,sandaltheodore@example.org,Dhanbad,Nagaland,India,2025-11-30
+50,Jairaj,Shan,ucchalwali@example.net,Mango,Punjab,India,2025-11-15

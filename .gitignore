@@ -1,0 +1,5 @@
+data-generator/output/
+__pycache__/
+*.pyc
+.env
+.venv/
